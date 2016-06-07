@@ -3,8 +3,8 @@ Welcome to the ipboard-api wiki!
 
 * [Ipboard](#ipboardApi) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
 
-* [Ipboard.core](#https://github.com/Raesta/ipboard-api/wiki/Core) ()
-  * [Ipboard.core.hello](#https://github.com/Raesta/ipboard-api/wiki/Core) ()
+* [Ipboard.core](https://github.com/Raesta/ipboard-api/wiki/Core) ()
+  * [Ipboard.core.hello](https://github.com/Raesta/ipboard-api/wiki/Core) ()
 
 * [Ipboard.members](#ipboardApi) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
   * [Ipboard.members.getAll](#ipboardApi) (callback)
