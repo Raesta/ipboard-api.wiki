@@ -1,4 +1,4 @@
-Node package for interact with your [Ipboard](https://invisionpower.com/4guides/developing-plugins-and-applications/rest-api/) Community.
+Node.js wrapper for the Ipboard Community 
 ---
 
 * [Ipboard](#ipboardApi) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
