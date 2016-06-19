@@ -20,9 +20,9 @@ Node.js wrapper for the Ipboard Community
     * [Ipboard.forums.topics.update](https://github.com/Raesta/ipboard-api/wiki/Topics) (id, data, callback)
     * [Ipboard.forums.topics.delete](https://github.com/Raesta/ipboard-api/wiki/Topics) (id, callback)
 
-* [Ipboard.posts](https://github.com/Raesta/ipboard-api/wiki/Posts) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
-  * [Ipboard.posts.getAll](https://github.com/Raesta/ipboard-api/wiki/Posts) (callback)
-  * [Ipboard.posts.getOne](https://github.com/Raesta/ipboard-api/wiki/Posts) (id, callback)
-  * [Ipboard.posts.create](https://github.com/Raesta/ipboard-api/wiki/Posts) (data, callback)
-  * [Ipboard.posts.update](https://github.com/Raesta/ipboard-api/wiki/Posts) (id, data, callback)
-  * [Ipboard.posts.delete](https://github.com/Raesta/ipboard-api/wiki/Posts) (id, callback)
+  * [Ipboard.forums.posts](https://github.com/Raesta/ipboard-api/wiki/Posts) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
+    * [Ipboard.forums.posts.getAll](https://github.com/Raesta/ipboard-api/wiki/Posts) (callback)
+    * [Ipboard.forums.posts.getOne](https://github.com/Raesta/ipboard-api/wiki/Posts) (id, callback)
+    * [Ipboard.forums.posts.create](https://github.com/Raesta/ipboard-api/wiki/Posts) (data, callback)
+    * [Ipboard.forums.posts.update](https://github.com/Raesta/ipboard-api/wiki/Posts) (id, data, callback)
+    * [Ipboard.forums.posts.delete](https://github.com/Raesta/ipboard-api/wiki/Posts) (id, callback)
