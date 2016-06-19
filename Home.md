@@ -6,12 +6,12 @@ Node.js wrapper for the Ipboard Community
 * [Ipboard.core](https://github.com/Raesta/ipboard-api/wiki/Core) ()
   * [Ipboard.core.hello](https://github.com/Raesta/ipboard-api/wiki/Core) ()
 
-* [Ipboard.members](https://github.com/Raesta/ipboard-api/wiki/Members) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
-  * [Ipboard.members.getAll](https://github.com/Raesta/ipboard-api/wiki/Members) (callback)
-  * [Ipboard.members.getOne](https://github.com/Raesta/ipboard-api/wiki/Members) (id, callback)
-  * [Ipboard.members.create](https://github.com/Raesta/ipboard-api/wiki/Members) (data, callback)
-  * [Ipboard.members.update](https://github.com/Raesta/ipboard-api/wiki/Members) (id, data, callback)
-  * [Ipboard.members.delete](https://github.com/Raesta/ipboard-api/wiki/Members) (id, callback)
+  * [Ipboard.core.members](https://github.com/Raesta/ipboard-api/wiki/Members) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
+    * [Ipboard.core.members.getAll](https://github.com/Raesta/ipboard-api/wiki/Members) (callback)
+    * [Ipboard.core.members.getOne](https://github.com/Raesta/ipboard-api/wiki/Members) (id, callback)
+    * [Ipboard.core.members.create](https://github.com/Raesta/ipboard-api/wiki/Members) (data, callback)
+    * [Ipboard.core.members.update](https://github.com/Raesta/ipboard-api/wiki/Members) (id, data, callback)
+    * [Ipboard.core.members.delete](https://github.com/Raesta/ipboard-api/wiki/Members) (id, callback)
 
 * [Ipboard.topics](https://github.com/Raesta/ipboard-api/wiki/Topics) (apiUrl, apiKey) - Constructor, apiUrl & apiKey are required.
   * [Ipboard.topics.getAll](https://github.com/Raesta/ipboard-api/wiki/Topics) (callback)
